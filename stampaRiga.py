@@ -1,0 +1,1 @@
+print('Versione Ufficiale 1')
